@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(timeout 10 python:*)",
+      "Bash(timeout 15 python:*)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(taskkill:*)",
+      "Bash(timeout 180 bash -c 'cd \"\"\"\"C:/Users/Tuchis/Documents/Universidad/Noveno Semestre 2025-2/PLN/saborChat_v3/saborchat/backend\"\"\"\" && python main_conversational.py')",
+      "Bash(timeout 120 python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

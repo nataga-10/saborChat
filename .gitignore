@@ -1,0 +1,15 @@
+# Entornos y dependencias
+venv/
+**/venv/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
